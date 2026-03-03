@@ -48,24 +48,7 @@ Paired GPU-vs-CPU comparison: n repeated runs, then statistical tests (Wilcoxon 
 2. Pick a metric: `MaximizationMetric` or `MinimizationMetric`
 3. Call `run_full_analysis(config, run_func, metric)` — returns `StatisticalResults` with p-values, speedup factor, and 95% CI
 
-#### `artifacts/` — Usage demos
-
-Standalone scripts that reproduce the project's benchmark experiments using the library API:
-
-- `artifacts/xor_perceptron/demo.py` — XOR perceptron GA (full GPU pipeline via high-level wrappers)
-- `artifacts/xor_perceptron/analysis.py` — paired statistical analysis (30 runs, maximization)
-- `artifacts/tsp/demo.py` — Traveling Salesman Problem GA (GPU fitness + mutation, CPU crossover for permutation validity)
-- `artifacts/tsp/analysis.py` — paired statistical analysis (30 runs, minimization)
-
-Run from the `core-lib/` directory:
-
-```bash
-python -m artifacts.xor_perceptron.demo
-python -m artifacts.xor_perceptron.analysis
-python -m artifacts.tsp.demo
-python -m artifacts.tsp.analysis
-```
 
 ## License
 
-TODO: add license
+MIT
