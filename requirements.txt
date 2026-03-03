@@ -1,0 +1,5 @@
+numba>=0.60
+numpy>=1.24
+cuda-python>=12.0
+psutil>=5.9
+scipy>=1.11
